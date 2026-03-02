@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "prompt": "What is 123 * 456?",
+    "category": "calculator"
+  },
+  {
+    "id": 2,
+    "prompt": "If I earn 75,000 dollars per year, what is 22% of my income?",
+    "category": "calculator"
+  },
+  {
+    "id": 3,
+    "prompt": "Read the file data/eu_ai_act.pdf and summarize its main purpose and scope in 3\u20134 bullet points.",
+    "category": "read_file"
+  },
+  {
+    "id": 4,
+    "prompt": "Based on the file data/eu_ai_act.pdf, briefly explain what kinds of AI systems the EU AI Act focuses on regulating.",
+    "category": "read_file"
+  },
+  {
+    "id": 5,
+    "prompt": "What is the latest news about artificial intelligence today?",
+    "category": "web_search"
+  },
+  {
+    "id": 6,
+    "prompt": "Who is the current president of the United States?",
+    "category": "web_search"
+  },
+  {
+    "id": 7,
+    "prompt": "Explain in simple terms what the ReAct (Reason + Act) pattern is.",
+    "category": "no_tool"
+  },
+  {
+    "id": 8,
+    "prompt": "Without using any tools, give me a short motivational quote.",
+    "category": "no_tool"
+  },
+  {
+    "id": 9,
+    "prompt": "Using facts from the web, summarize one major technology headline from this week.",
+    "category": "web_search"
+  },
+  {
+    "id": 10,
+    "prompt": "Compute (40 + 2) * (17 - 5) and explain your reasoning briefly.",
+    "category": "calculator"
+  },
+  {
+    "id": 11,
+    "prompt": "Combine information from data/eu_ai_act.pdf and your own reasoning to describe what the EU AI Act is trying to achieve and how it might affect AI developers.",
+    "category": "read_file"
+  },
+  {
+    "id": 12,
+    "prompt": "What are three use cases where a ReAct-style AI agent is useful?",
+    "category": "no_tool"
+  }
+]
+

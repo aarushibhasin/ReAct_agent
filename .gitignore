@@ -1,0 +1,31 @@
+.# OS / editor
+.DS_Store
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# Local config & secrets
+.env
+
+# Test / tooling caches
+.pytest_cache/
+.deepeval/
+
+# Runtime and evaluation artifacts
+traces/
+
+# Misc
+.idea/
+.vscode/
+PROJECT_OVERVIEW.md
+
+data/

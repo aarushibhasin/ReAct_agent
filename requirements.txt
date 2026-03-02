@@ -1,0 +1,19 @@
+# Google ADK and Gemini
+google-adk>=0.1.0
+google-genai>=1.0.0
+
+# Streamlit UI
+streamlit>=1.28.0
+
+# Web search
+ddgs>=1.0.0           # DuckDuckGo fallback (optional)
+requests>=2.31.0      # HTTP client for LangSearch
+
+# File formats (PDF reading for data/)
+PyPDF2>=3.0.0
+
+# Env and paths
+python-dotenv>=1.0.0
+
+# Evaluation
+deepeval>=2.9.0
